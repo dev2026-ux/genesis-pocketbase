@@ -1,0 +1,10 @@
+node_modules/
+pb_data/
+.git/
+.env
+*.log
+.vscode/
+.DS_Store
+package-lock.json
+pocketbase.exe
+pbRelease.exe
